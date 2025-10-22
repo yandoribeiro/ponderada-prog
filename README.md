@@ -69,7 +69,3 @@ plt.show()
 # Gráficos:
 
 <img width="989" height="1190" alt="image" src="https://github.com/user-attachments/assets/b54cae12-7699-432c-9484-1a7992cc1e00" />
-
-<img width="989" height="1190" alt="image" src="https://github.com/user-attachments/assets/0f3dac27-46ee-4cd4-a1be-c8d8d069b3ae" />
-
-<img width="989" height="1190" alt="image" src="https://github.com/user-attachments/assets/fff384d2-b3f0-4050-945a-a1449436cd48" />
